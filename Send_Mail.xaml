@@ -182,7 +182,7 @@
                     <OutArgument x:TypeArguments="x:String">[ToMail]</OutArgument>
                   </Assign.To>
                   <Assign.Value>
-                    <InArgument x:TypeArguments="x:String">[in_configMap("lux1.sdfm.xc.mail.recipientsTo")]</InArgument>
+                    <InArgument x:TypeArguments="x:String">[in_configMap("lux1.sdaf.xc.mail.recipientsTo")]</InArgument>
                   </Assign.Value>
                 </Assign>
                 <ui:LogMessage DisplayName="Log Address" sap:VirtualizedContainerService.HintSize="334,91" sap2010:WorkflowViewState.IdRef="LogMessage_2" Level="Info" Message="[&quot;To &quot; + ToMail]" />
@@ -191,7 +191,7 @@
                     <OutArgument x:TypeArguments="x:String">[SubjectMail]</OutArgument>
                   </Assign.To>
                   <Assign.Value>
-                    <InArgument x:TypeArguments="x:String">[in_configMap("lux1.sdfm.xc.mail.subject")]</InArgument>
+                    <InArgument x:TypeArguments="x:String">[in_configMap("lux1.sdaf.xc.mail.subject")]</InArgument>
                   </Assign.Value>
                 </Assign>
                 <ui:LogMessage DisplayName="Log Subject" sap:VirtualizedContainerService.HintSize="314,91" sap2010:WorkflowViewState.IdRef="LogMessage_3" Level="Info" Message="[&quot;Subject: &quot; + SubjectMail]" />
@@ -200,7 +200,7 @@
                     <OutArgument x:TypeArguments="x:String">[TextMail]</OutArgument>
                   </Assign.To>
                   <Assign.Value>
-                    <InArgument x:TypeArguments="x:String">[in_configMap("lux1.sdfm.xc.mail.body") + vbCrLf + "An error has been generated " + in_exceptionMessage + " at " + in_exceptionSource]</InArgument>
+                    <InArgument x:TypeArguments="x:String">[in_configMap("lux1.sdaf.xc.mail.body") + vbCrLf + "An error has been generated " + in_exceptionMessage + " at " + in_exceptionSource]</InArgument>
                   </Assign.Value>
                 </Assign>
                 <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="314,91" sap2010:WorkflowViewState.IdRef="LogMessage_4" Level="Info" Message="[&quot;Text: &quot; + TextMail]" />
@@ -226,7 +226,7 @@
                     <OutArgument x:TypeArguments="x:String">[ToMail]</OutArgument>
                   </Assign.To>
                   <Assign.Value>
-                    <InArgument x:TypeArguments="x:String">[in_configMap("lux1.sdfm.mail.recipientsTo")]</InArgument>
+                    <InArgument x:TypeArguments="x:String">[in_configMap("lux1.sdaf.mail.recipientsTo")]</InArgument>
                   </Assign.Value>
                 </Assign>
                 <ui:LogMessage DisplayName="Log Address" sap:VirtualizedContainerService.HintSize="581,91" sap2010:WorkflowViewState.IdRef="LogMessage_5" Level="Info" Message="[&quot;To: &quot; + ToMail]" />
@@ -235,7 +235,7 @@
                     <OutArgument x:TypeArguments="x:String">[SubjectMail]</OutArgument>
                   </Assign.To>
                   <Assign.Value>
-                    <InArgument x:TypeArguments="x:String">[in_configMap("lux1.sdfm.mail.subject")]</InArgument>
+                    <InArgument x:TypeArguments="x:String">[in_configMap("lux1.sdaf.mail.subject")]</InArgument>
                   </Assign.Value>
                 </Assign>
                 <ui:LogMessage DisplayName="Log Subject" sap:VirtualizedContainerService.HintSize="581,91" sap2010:WorkflowViewState.IdRef="LogMessage_6" Level="Info" Message="[&quot;Subject: &quot; + SubjectMail]" />
@@ -244,7 +244,7 @@
                     <OutArgument x:TypeArguments="x:String">[TextMail]</OutArgument>
                   </Assign.To>
                   <Assign.Value>
-                    <InArgument x:TypeArguments="x:String">[in_configMap("lux1.sdfm.mail.body")]</InArgument>
+                    <InArgument x:TypeArguments="x:String">[in_configMap("lux1.sdaf.mail.body")]</InArgument>
                   </Assign.Value>
                 </Assign>
                 <If Condition="[in_blankJobsList IsNot Nothing]" DisplayName="If BlankJobList has content" sap:VirtualizedContainerService.HintSize="581,239" sap2010:WorkflowViewState.IdRef="If_1">

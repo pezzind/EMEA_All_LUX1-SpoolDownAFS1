@@ -83,7 +83,7 @@
               <OutArgument x:TypeArguments="x:String">[out_blankJobsList]</OutArgument>
             </Assign.To>
             <Assign.Value>
-              <InArgument x:TypeArguments="x:String">[in_configMap("lux1.sdfm.listBlankItemStart")]</InArgument>
+              <InArgument x:TypeArguments="x:String">[in_configMap("lux1.sdaf.listBlankItemStart")]</InArgument>
             </Assign.Value>
           </Assign>
           <ui:ForEach x:TypeArguments="x:String" CurrentIndex="{x:Null}" DisplayName="For Each item in the list" sap:VirtualizedContainerService.HintSize="352,449" sap2010:WorkflowViewState.IdRef="ForEach`1_1" Values="[in_blankJobList]">

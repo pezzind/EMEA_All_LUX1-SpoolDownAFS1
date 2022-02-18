@@ -104,10 +104,10 @@
                 <mva:VisualBasicReference x:TypeArguments="scg:Dictionary(x:String, x:String)" ExpressionText="configMap" />
               </OutArgument>
               <InArgument x:TypeArguments="x:String" x:Key="in_testFlagAssetName">
-                <Literal x:TypeArguments="x:String">lux1.sdfm.testmode</Literal>
+                <Literal x:TypeArguments="x:String">lux1.sdaf.testmode</Literal>
               </InArgument>
               <InArgument x:TypeArguments="x:String" x:Key="in_configAssetName">
-                <Literal x:TypeArguments="x:String">lux1.sdfm.config</Literal>
+                <Literal x:TypeArguments="x:String">lux1.sdaf.config</Literal>
               </InArgument>
             </ui:InvokeWorkflowFile.Arguments>
           </ui:InvokeWorkflowFile>
